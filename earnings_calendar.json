@@ -124,11 +124,10 @@
   },
   "AVGO": {
     "date": "2026-12-09",
-    "period_end": "2026-11-03",
+    "period_end": "2026-11-01",
     "quarter": "FY26Q4",
-    "updated_at": "2026-11-13T02:34:17",
-    "report_time": "after_close",
-    "source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+    "updated_at": "2026-11-29T02:32:20",
+    "source": "https://investors.broadcom.com/events/event-details/q4-2026-broadcom-earnings-conference-call",
     "last_report_date": "2026-09-02",
     "last_report_quarter": "FY26Q3"
   },
