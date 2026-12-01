@@ -935,11 +935,10 @@
   },
   "CIEN": {
     "date": "2026-12-10",
-    "period_end": null,
+    "period_end": "2026-11-01",
     "quarter": "FY26Q4",
-    "updated_at": "2026-11-13T02:34:18",
-    "report_time": "before_open",
-    "source": "https://www.businesswire.com/news/home/20261112305543/en/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results"
+    "updated_at": "2026-12-01T02:32:00",
+    "source": "https://finviz.com/news/421814/ciena-announces-reporting-date-and-web-broadcast-for-fiscal-fourth-quarter-and-year-end-2026-results"
   },
   "HPE": {
     "date": "2026-11-23",
