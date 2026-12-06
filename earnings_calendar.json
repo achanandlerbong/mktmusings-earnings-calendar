@@ -559,13 +559,13 @@
     "last_report_quarter": "FY27Q1"
   },
   "MU": {
-    "date": "2026-12-16",
-    "last_report_date": "2026-09-30",
-    "last_report_quarter": "FY26Q4",
+    "date": "2026-12-17",
     "period_end": "2026-11-26",
     "quarter": "FY27Q1",
-    "source": "https://www.wallstreethorizon.com/micron-earnings-calendar",
-    "updated_at": "2026-10-01T02:38:26"
+    "updated_at": "2026-12-06T02:32:32",
+    "source": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
+    "last_report_date": "2026-09-30",
+    "last_report_quarter": "FY26Q4"
   },
   "NBIS": {
     "date": "2026-11-12",
