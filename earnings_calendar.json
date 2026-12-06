@@ -203,12 +203,12 @@
   },
   "COST": {
     "date": "2026-12-10",
-    "last_report_date": "2026-09-24",
-    "last_report_quarter": "FY26Q4",
     "period_end": "2026-11-29",
     "quarter": "FY27Q1",
-    "source": "https://www.wallstreethorizon.com/costco-earnings-calendar",
-    "updated_at": "2026-09-29T02:42:10"
+    "updated_at": "2026-12-06T02:32:30",
+    "source": "https://investor.costco.com/events-and-presentations/events/event-details/2026/Q1-2027-Earnings-Call/default.aspx",
+    "last_report_date": "2026-09-24",
+    "last_report_quarter": "FY26Q4"
   },
   "CRCL": {
     "date": "2026-11-04",
