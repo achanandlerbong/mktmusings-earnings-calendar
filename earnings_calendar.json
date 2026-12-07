@@ -808,11 +808,13 @@
     "last_report_quarter": "FY27Q2"
   },
   "TMO": {
-    "date": "2026-10-21",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://finviz.com/news/395919/thermo-fisher-scientific-to-hold-earnings-conference-call-on-wednesday-october-21-2026",
-    "updated_at": "2026-10-21T02:35:35"
+    "date": "2027-02-02",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-07T02:32:59",
+    "source": "https://www.sec.gov/Archives/edgar/data/0000097745/000009774526000173/q32026earnings8kex99_1.htm",
+    "last_report_date": "2026-10-21",
+    "last_report_quarter": "FY26Q3"
   },
   "TSLA": {
     "date": "2027-03-02",
