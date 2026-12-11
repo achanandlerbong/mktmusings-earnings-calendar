@@ -169,13 +169,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "CLS": {
-    "date": "2026-10-26",
-    "last_report_date": "2026-07-27",
-    "last_report_quarter": "FY26Q2",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://finviz.com/news/399550/celestica",
-    "updated_at": "2026-10-25T02:32:24"
+    "date": "2027-01-25",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:39",
+    "source": "https://www.earningswhispers.com/stocks/CLS",
+    "last_report_date": "2026-10-26",
+    "last_report_quarter": "FY26Q3"
   },
   "CMG": {
     "date": "2026-10-28",
