@@ -79,11 +79,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "ALAB": {
-    "date": "2026-11-03",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "updated_at": "2026-11-02T02:35:42",
-    "source": "https://finviz.com/news/399499"
+    "date": "2027-02-09",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:23",
+    "source": "https://seekingalpha.com/pr/20394867",
+    "last_report_date": "2026-11-03",
+    "last_report_quarter": "FY26Q3"
   },
   "AMBA": {
     "date": "2026-11-24",
