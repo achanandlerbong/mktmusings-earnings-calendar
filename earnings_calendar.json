@@ -16,11 +16,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "3008.TW": {
-    "date": "2026-10-09",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://www.taipeitimes.com/News/biz/archives/2026/10/09/2003865637",
-    "updated_at": "2026-10-11T02:37:17"
+    "date": "2027-01-07",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:16",
+    "source": "https://quartr.com/events/largan-precision-co-ltd-3008-q4-2025_FTd9L9eF",
+    "last_report_date": "2026-10-09",
+    "last_report_quarter": "FY26Q3"
   },
   "AAOI": {
     "date": "2026-11-05",
