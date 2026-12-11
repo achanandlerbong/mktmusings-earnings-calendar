@@ -1,10 +1,12 @@
 {
   "2382.HK": {
-    "date": "2026-08-26",
-    "period_end": "2026-06-30",
-    "quarter": "FY26H1",
-    "source": "https://www.tipranks.com/news/company-announcements/sunny-optical-sets-board-meeting-to-approve-interim-results",
-    "updated_at": "2026-08-24T02:34:00"
+    "date": "2027-03-29",
+    "period_end": "2026-12-31",
+    "quarter": "FY26H2",
+    "updated_at": "2026-12-11T02:37:37",
+    "source": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033003334.pdf",
+    "last_report_date": "2026-08-26",
+    "last_report_quarter": "FY26H1"
   },
   "2498.HK": {
     "date": "2027-03-10",
