@@ -588,13 +588,13 @@
     "last_report_quarter": "FY26Q4"
   },
   "NBIS": {
-    "date": "2026-11-12",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "updated_at": "2026-11-16T02:36:13",
-    "source": "https://nebius.com/newsroom/nebius-group-announces-date-of-third-quarter-2026-results-and-conference-call",
-    "last_report_date": "2026-07-29",
-    "last_report_quarter": "FY26Q2"
+    "date": "2027-02-11",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:37:23",
+    "source": "https://nebius.com/newsroom/nebius-reports-fourth-quarter-and-full-year-2025-financial-results",
+    "last_report_date": "2026-11-12",
+    "last_report_quarter": "FY26Q3"
   },
   "NET": {
     "date": "2027-02-04",
