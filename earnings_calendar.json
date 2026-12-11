@@ -534,13 +534,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "MDTKF": {
-    "date": "2026-10-30",
-    "last_report_date": "2026-08-10",
-    "last_report_quarter": "FY26Q2",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "verified-2026-10-24",
-    "updated_at": "2026-10-24T02:38:15"
+    "date": "2027-02-04",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:37:17",
+    "source": "https://www.mediatek.com/investor-relations",
+    "last_report_date": "2026-10-30",
+    "last_report_quarter": "FY26Q3"
   },
   "META": {
     "date": "2026-10-21",
