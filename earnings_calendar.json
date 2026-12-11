@@ -678,13 +678,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "ON": {
-    "date": "2026-11-02",
-    "period_end": "2026-10-02",
-    "quarter": "FY26Q3",
-    "updated_at": "2026-10-30T02:33:35",
-    "source": "https://www.placera.se/pressmeddelanden/on-semiconductor-onsemi-to-announce-third-quarter-financial-results-20261015",
-    "last_report_date": "2026-08-03",
-    "last_report_quarter": "FY26Q2"
+    "date": "2027-02-08",
+    "period_end": "2027-01-02",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:37:32",
+    "source": "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-to-announce-fourth-quarter-and-2025-annual-financial-results",
+    "last_report_date": "2026-11-02",
+    "last_report_quarter": "FY26Q3"
   },
   "ORCL": {
     "date": "2026-12-14",
