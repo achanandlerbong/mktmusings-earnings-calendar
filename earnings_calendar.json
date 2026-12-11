@@ -268,13 +268,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "DDOG": {
-    "date": "2026-11-04",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "updated_at": "2026-11-03T02:34:47",
-    "source": "https://finviz.com/news/402639/datadog-announces-date-of-third-quarter-fiscal-year-2026-earnings-call",
-    "last_report_date": "2026-08-06",
-    "last_report_quarter": "FY26Q2"
+    "date": "2027-02-09",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:52",
+    "source": "https://public.com/stocks/ddog/earnings",
+    "last_report_date": "2026-11-04",
+    "last_report_quarter": "FY26Q3"
   },
   "DGX": {
     "date": "2026-10-22",
