@@ -196,13 +196,13 @@
     "last_report_quarter": "FY27Q1"
   },
   "COIN": {
-    "date": "2026-10-29",
-    "last_report_date": "2026-07-30",
-    "last_report_quarter": "FY26Q2",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://investingnews.com/coinbase-announces-date-of-third-quarter-2026-financial-results/",
-    "updated_at": "2026-10-28T02:36:29"
+    "date": "2027-02-11",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:43",
+    "source": "https://www.wallstreethorizon.com/coinbase-earnings-calendar",
+    "last_report_date": "2026-10-29",
+    "last_report_quarter": "FY26Q3"
   },
   "CORZ": {
     "date": "2026-11-05",
