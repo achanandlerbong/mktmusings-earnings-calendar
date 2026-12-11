@@ -133,13 +133,13 @@
     "last_report_quarter": "FY27Q2"
   },
   "AVGO": {
-    "date": "2026-12-09",
-    "period_end": "2026-11-01",
-    "quarter": "FY26Q4",
-    "updated_at": "2026-12-08T02:35:14",
-    "source": "https://investors.broadcom.com/events/event-details/q4-2026-broadcom-earnings-conference-call",
-    "last_report_date": "2026-09-02",
-    "last_report_quarter": "FY26Q3"
+    "date": "2027-03-03",
+    "period_end": "2027-02-01",
+    "quarter": "FY27Q1",
+    "updated_at": "2026-12-11T02:36:31",
+    "source": "https://days.to/broadcom-earnings/q1-fy2027",
+    "last_report_date": "2026-12-09",
+    "last_report_quarter": "FY26Q4"
   },
   "BE": {
     "date": "2026-10-22",
