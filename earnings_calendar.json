@@ -97,13 +97,13 @@
     "last_report_quarter": "FY27Q3"
   },
   "AMD": {
-    "date": "2026-11-03",
-    "period_end": "2026-09-26",
-    "quarter": "FY26Q3",
-    "updated_at": "2026-11-02T02:35:44",
-    "source": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
-    "last_report_date": "2026-08-04",
-    "last_report_quarter": "FY26Q2"
+    "date": "2027-02-02",
+    "period_end": "2026-12-26",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:26",
+    "source": "https://ir.amd.com/news-events/press-releases",
+    "last_report_date": "2026-11-03",
+    "last_report_quarter": "FY26Q3"
   },
   "AMSSY": {
     "date": "2027-02-16",
