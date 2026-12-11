@@ -928,13 +928,13 @@
     "last_report_quarter": "FY27Q3"
   },
   "WOLF": {
-    "date": "2026-11-04",
-    "period_end": "2026-09-27",
-    "quarter": "FY27Q1",
-    "updated_at": "2026-11-03T02:35:10",
-    "source": "https://finviz.com/news/403322/wolfspeed-inc-announces-date-of-fiscal-first-quarter-earnings-call-for-november-4-2026",
-    "last_report_date": "2026-08-19",
-    "last_report_quarter": "FY26Q4"
+    "date": "2027-02-03",
+    "period_end": "2026-12-27",
+    "quarter": "FY27Q2",
+    "updated_at": "2026-12-11T02:37:40",
+    "source": "https://finance.yahoo.com/quote/WOLF/",
+    "last_report_date": "2026-11-04",
+    "last_report_quarter": "FY27Q1"
   },
   "WULF": {
     "date": "2026-11-06",
