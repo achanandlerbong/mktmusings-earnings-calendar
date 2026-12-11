@@ -286,11 +286,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "DHR": {
-    "date": "2026-10-21",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://finviz.com/news/394463/danaher-schedules-third-quarter-2026-earnings-conference-call",
-    "updated_at": "2026-10-21T02:35:36"
+    "date": "2027-01-27",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:56",
+    "source": "https://quartr.com/companies/danaher-corporation_3685",
+    "last_report_date": "2026-10-21",
+    "last_report_quarter": "FY26Q3"
   },
   "DOCU": {
     "date": "2026-12-03",
