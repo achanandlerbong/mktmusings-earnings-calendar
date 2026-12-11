@@ -160,11 +160,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "CAT": {
-    "date": "2026-10-29",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://www.caterpillar.com/en/news/corporate-press-releases/h/caterpillar-to-announce-3Q-2026-financial-results-on-oct-29.html",
-    "updated_at": "2026-10-28T02:36:27"
+    "date": "2027-01-28",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:36",
+    "source": "https://finance.yahoo.com/news/caterpillar-q4-earnings-call-highlights-023913995.html",
+    "last_report_date": "2026-10-29",
+    "last_report_quarter": "FY26Q3"
   },
   "CLS": {
     "date": "2026-10-26",
