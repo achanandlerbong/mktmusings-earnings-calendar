@@ -968,10 +968,12 @@
     "source": "https://www.marketbeat.com/earnings/reports/2026-11-23-hewlett-packard-enterprise-stock/"
   },
   "DELL": {
-    "date": "2026-11-24",
-    "period_end": null,
-    "quarter": "FY27Q3",
-    "updated_at": "2026-11-16T02:36:06",
-    "source": "https://walnutinvest.com/stocks/dell/earnings"
+    "date": "2027-02-25",
+    "period_end": "2027-01-30",
+    "quarter": "FY27Q4",
+    "updated_at": "2026-12-11T02:36:53",
+    "source": "https://public.com/stocks/dell/earnings",
+    "last_report_date": "2026-11-24",
+    "last_report_quarter": "FY27Q3"
   }
 }
