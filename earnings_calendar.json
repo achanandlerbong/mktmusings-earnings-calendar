@@ -660,13 +660,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "NVTS": {
-    "date": "2026-11-03",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "updated_at": "2026-11-02T02:36:12",
-    "source": "https://finviz.com/news/402023/navitas-semiconductor-to-report-q3-2026-financial-results-on-tuesday-november-3-2026",
-    "last_report_date": "2026-07-27",
-    "last_report_quarter": "FY26Q2"
+    "date": "2027-02-23",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:37:29",
+    "source": "https://www.barchart.com/story/news/37272281/navitas-semiconductor-to-report-q4-and-full-year-2025-financial-results-on-tuesday-february-24-2026",
+    "last_report_date": "2026-11-03",
+    "last_report_quarter": "FY26Q3"
   },
   "NXPI": {
     "date": "2026-10-27",
