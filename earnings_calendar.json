@@ -858,13 +858,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "TWLO": {
-    "date": "2026-10-29",
-    "last_report_date": "2026-08-06",
-    "last_report_quarter": "FY26Q2",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://investors.twilio.com/",
-    "updated_at": "2026-08-14T02:37:47"
+    "date": "2027-02-11",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:37:34",
+    "source": "https://en.arincen.com/instruments/TWLO/earnings",
+    "last_report_date": "2026-10-29",
+    "last_report_quarter": "FY26Q3"
   },
   "TWST": {
     "date": "2026-11-12",
