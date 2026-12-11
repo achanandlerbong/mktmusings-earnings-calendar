@@ -633,13 +633,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "NOW": {
-    "date": "2026-10-28",
-    "last_report_date": "2026-07-22",
-    "last_report_quarter": "FY26Q2",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-to-Announce-Third-Quarter-2026-Financial-Results-on-October-28/default.aspx",
-    "updated_at": "2026-10-27T02:37:23"
+    "date": "2027-01-27",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:37:26",
+    "source": "https://investor.servicenow.com/news/news-details/2026/ServiceNow-to-Announce-Fourth-Quarter-and-Full-Year-2025-Financial-Results-on-January-28/default.aspx",
+    "last_report_date": "2026-10-28",
+    "last_report_quarter": "FY26Q3"
   },
   "NVDA": {
     "date": "2026-11-17",
