@@ -624,13 +624,13 @@
     "last_report_quarter": "FY26Q2"
   },
   "NOVT": {
-    "date": "2026-11-09",
-    "period_end": null,
-    "quarter": "FY26Q3",
-    "updated_at": "2026-11-14T02:32:27",
-    "source": "https://finviz.com/news/419603/novanta-announces-financial-results-for-the-third-quarter-2026",
-    "last_report_date": "2026-08-05",
-    "last_report_quarter": "FY26Q2"
+    "date": "2027-02-23",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:37:25",
+    "source": "https://www.businesswire.com/news/home/20260122139513/en/Novanta-Inc.-Schedules-Earnings-Release-and-Conference-Call-for-Tuesday-February-24-2026",
+    "last_report_date": "2026-11-09",
+    "last_report_quarter": "FY26Q3"
   },
   "NOW": {
     "date": "2026-10-28",
