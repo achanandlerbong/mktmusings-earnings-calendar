@@ -950,11 +950,13 @@
     "source": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Announces-Date-of-Third-Quarter-2026-Earnings-Release-and-Conference-Call/"
   },
   "CIEN": {
-    "date": "2026-12-10",
-    "period_end": "2026-11-01",
-    "quarter": "FY26Q4",
-    "updated_at": "2026-12-08T02:35:15",
-    "source": "https://s25.q4cdn.com/550667411/files/doc_news/Ciena-Announces-Reporting-Date-and-Web-Broadcast-for-Fiscal-Fourth-Quarter-and-Year-End-2026-Results-2026.pdf"
+    "date": "2027-03-04",
+    "period_end": "2027-01-30",
+    "quarter": "FY27Q1",
+    "updated_at": "2026-12-11T02:36:37",
+    "source": "https://s25.q4cdn.com/550667411/files/doc_news/2026/03/Ciena-Reports-Fiscal-First-Quarter-2026-Financial-Results.pdf",
+    "last_report_date": "2026-12-10",
+    "last_report_quarter": "FY26Q4"
   },
   "HPE": {
     "date": "2026-11-23",
