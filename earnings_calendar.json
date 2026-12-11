@@ -277,13 +277,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "DGX": {
-    "date": "2026-10-22",
-    "last_report_date": "2026-07-23",
-    "last_report_quarter": "FY26Q2",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://www.ariva.de/aktien/quest-diagnostics-inc-aktie/news/quest-diagnostics-to-release-third-quarter-financial-results-12145092",
-    "updated_at": "2026-10-11T02:37:14"
+    "date": "2027-02-04",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:55",
+    "source": "https://www.tipranks.com/stocks/ch:qdi/earnings",
+    "last_report_date": "2026-10-22",
+    "last_report_quarter": "FY26Q3"
   },
   "DHR": {
     "date": "2026-10-21",
