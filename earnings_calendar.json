@@ -910,13 +910,13 @@
     "last_report_quarter": "FY26Q2"
   },
   "WDC": {
-    "date": "2026-10-22",
-    "last_report_date": "2026-08-05",
-    "last_report_quarter": "FY26Q4",
-    "period_end": "2026-10-03",
-    "quarter": "FY27Q1",
-    "source": "https://www.tipranks.com/stocks/wdc/earnings",
-    "updated_at": "2026-08-14T02:37:49"
+    "date": "2027-01-28",
+    "period_end": "2027-01-03",
+    "quarter": "FY27Q2",
+    "updated_at": "2026-12-11T02:37:38",
+    "source": "https://public.com/stocks/wdc/earnings",
+    "last_report_date": "2026-10-22",
+    "last_report_quarter": "FY27Q1"
   },
   "WMT": {
     "date": "2027-02-18",
