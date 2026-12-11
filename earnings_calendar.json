@@ -115,13 +115,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "AMZN": {
-    "date": "2026-10-29",
-    "last_report_date": "2026-07-30",
-    "last_report_quarter": "FY26Q2",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://ir.aboutamazon.com/events/event-details/2026/Q3-2026-Amazoncom-Inc-Earnings-Conference-Call/default.aspx",
-    "updated_at": "2026-10-28T02:36:50"
+    "date": "2027-02-04",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:36:28",
+    "source": "https://days.to/amazon-earnings/q4-2026",
+    "last_report_date": "2026-10-29",
+    "last_report_quarter": "FY26Q3"
   },
   "ARM": {
     "date": "2026-11-04",
