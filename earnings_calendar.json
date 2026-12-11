@@ -403,13 +403,13 @@
     "last_report_quarter": "FY26Q2"
   },
   "GOOGL": {
-    "date": "2026-10-28",
-    "last_report_date": "2026-07-22",
-    "last_report_quarter": "FY26Q2",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://primexbt.com/for-traders/alphabet-earnings-date/",
-    "updated_at": "2026-10-27T02:37:16"
+    "date": "2027-02-03",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:37:05",
+    "source": "https://days.to/when-is/alphabet-earnings",
+    "last_report_date": "2026-10-28",
+    "last_report_quarter": "FY26Q3"
   },
   "GS": {
     "date": "2027-01-19",
