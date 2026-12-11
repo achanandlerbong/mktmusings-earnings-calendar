@@ -642,13 +642,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "NVDA": {
-    "date": "2026-11-17",
-    "period_end": "2026-10-25",
-    "quarter": "FY27Q3",
-    "updated_at": "2026-11-16T02:36:09",
-    "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/",
-    "last_report_date": "2026-08-26",
-    "last_report_quarter": "FY27Q2"
+    "date": "2027-02-24",
+    "period_end": "2027-01-31",
+    "quarter": "FY27Q4",
+    "updated_at": "2026-12-11T02:37:28",
+    "source": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Fourth-Quarter-and-Fiscal-2026/default.aspx",
+    "last_report_date": "2026-11-17",
+    "last_report_quarter": "FY27Q3"
   },
   "NVO": {
     "date": "2027-02-03",
