@@ -890,13 +890,13 @@
     "last_report_quarter": "FY26Q3"
   },
   "V": {
-    "date": "2026-10-27",
-    "last_report_date": "2026-07-28",
-    "last_report_quarter": "FY26Q3",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q4",
-    "source": "https://investor.visa.com/news/news-details/2026/Visa-to-Announce-Fiscal-Fourth-Quarter-and-Full-Year-2026-Financial-Results-on-October-27-2026/default.aspx",
-    "updated_at": "2026-10-26T02:39:20"
+    "date": "2027-01-27",
+    "period_end": "2026-12-31",
+    "quarter": "FY27Q1",
+    "updated_at": "2026-12-11T02:37:35",
+    "source": "https://bullstory.io/en/stocks/v/earnings/2027-q1",
+    "last_report_date": "2026-10-27",
+    "last_report_quarter": "FY26Q4"
   },
   "VG": {
     "date": "2026-11-10",
