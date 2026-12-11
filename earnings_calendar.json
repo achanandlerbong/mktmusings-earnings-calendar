@@ -516,13 +516,13 @@
     "last_report_quarter": "FY27Q1"
   },
   "LLY": {
-    "date": "2026-10-29",
-    "last_report_date": "2026-08-06",
-    "last_report_quarter": "FY26Q2",
-    "period_end": "2026-09-30",
-    "quarter": "FY26Q3",
-    "source": "https://lilly.gcs-web.com/node/55096/pdf",
-    "updated_at": "2026-10-28T02:37:01"
+    "date": "2027-02-05",
+    "period_end": "2026-12-31",
+    "quarter": "FY26Q4",
+    "updated_at": "2026-12-11T02:37:14",
+    "source": "https://quartr.com/companies/eli-lilly-and-company_5159",
+    "last_report_date": "2026-10-29",
+    "last_report_quarter": "FY26Q3"
   },
   "LNG": {
     "date": "2026-10-29",
