@@ -52,11 +52,13 @@
     "last_report_quarter": "FY26Q4"
   },
   "AEHR": {
-    "date": "2026-11-02",
-    "period_end": "2026-08-31",
-    "quarter": "FY27Q1",
-    "updated_at": "2026-11-03T02:36:16",
-    "source": "https://finviz.com/news/400248/aehr-test-systems-to-announce-first-quarter-fiscal-2027-financial-results-on-november-2-2026"
+    "date": "2027-02-01",
+    "period_end": "2026-12-25",
+    "quarter": "FY27Q2",
+    "updated_at": "2026-12-11T02:36:21",
+    "source": "https://finviz.com/news/400248",
+    "last_report_date": "2026-11-02",
+    "last_report_quarter": "FY27Q1"
   },
   "AIXTRON": {
     "date": "2027-02-26",
