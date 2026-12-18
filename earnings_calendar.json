@@ -45,13 +45,13 @@
     "last_report_quarter": "FY26Q4"
   },
   "ACN": {
-    "date": "2026-12-17",
-    "period_end": "2026-11-30",
-    "quarter": "FY27Q1",
-    "updated_at": "2026-12-16T02:31:25",
-    "source": "https://newsroom.accenture.com/news/2026/accenture-to-announce-first-quarter-fiscal-2027-results",
-    "last_report_date": "2026-10-01",
-    "last_report_quarter": "FY26Q4"
+    "date": "2027-03-18",
+    "period_end": null,
+    "quarter": "FY27Q2",
+    "updated_at": "2026-12-18T07:06:39",
+    "source": "grokbot-rails",
+    "last_report_date": "2026-12-17",
+    "last_report_quarter": "FY27Q1"
   },
   "AEHR": {
     "date": "2027-02-01",
@@ -208,9 +208,9 @@
   },
   "CORZ": {
     "date": "2027-02-04",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-05",
     "last_report_quarter": "FY26Q3"
@@ -226,9 +226,9 @@
   },
   "CRCL": {
     "date": "2027-02-03",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-04",
     "last_report_quarter": "FY26Q3"
@@ -327,10 +327,10 @@
     "date": "2027-01-28",
     "last_report_date": "2026-10-29",
     "last_report_quarter": "FY26Q3",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
     "source": "grokbot-rails",
-    "updated_at": "2026-12-16T15:20:16"
+    "updated_at": "2026-12-18T07:06:39"
   },
   "ET": {
     "date": "2027-02-16",
@@ -352,9 +352,9 @@
   },
   "FMCC": {
     "date": "2027-01-28",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-10-29",
     "last_report_quarter": "FY26Q3"
@@ -363,16 +363,16 @@
     "date": "2027-01-27",
     "last_report_date": "2026-10-29",
     "last_report_quarter": "FY26Q3",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
     "source": "grokbot-rails",
-    "updated_at": "2026-12-16T15:20:16"
+    "updated_at": "2026-12-18T07:06:39"
   },
   "FRMI": {
     "date": "2027-02-11",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-12",
     "last_report_quarter": "FY26Q3"
@@ -397,9 +397,9 @@
   },
   "GLNG": {
     "date": "2027-02-17",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-18",
     "last_report_quarter": "FY26Q3"
@@ -424,9 +424,9 @@
   },
   "HSAI": {
     "date": "2027-02-09",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-10",
     "last_report_quarter": "FY26Q3"
@@ -442,19 +442,19 @@
   },
   "ILMN": {
     "date": "2027-01-28",
-    "period_end": null,
+    "period_end": "2027-01-03",
     "quarter": "FY26Q4",
     "source": "grokbot-rails",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "last_report_date": "2026-10-29",
     "last_report_quarter": "FY26Q3"
   },
   "INIO": {
     "date": "2027-01-26",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
     "source": "grokbot-rails",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "last_report_date": "2026-10-27",
     "last_report_quarter": "FY26Q3"
   },
@@ -585,13 +585,13 @@
     "last_report_quarter": "FY27Q1"
   },
   "MU": {
-    "date": "2026-12-17",
-    "period_end": "2026-11-26",
-    "quarter": "FY27Q1",
-    "updated_at": "2026-12-16T02:31:27",
-    "source": "https://finviz.com/news/425476/micron-technology-to-report-fiscal-first-quarter-results-on-december-17-2026",
-    "last_report_date": "2026-09-30",
-    "last_report_quarter": "FY26Q4"
+    "date": "2027-03-24",
+    "period_end": null,
+    "quarter": "FY27Q2",
+    "updated_at": "2026-12-18T07:06:39",
+    "source": "grokbot-rails",
+    "last_report_date": "2026-12-17",
+    "last_report_quarter": "FY27Q1"
   },
   "NBIS": {
     "date": "2027-02-11",
@@ -622,9 +622,9 @@
   },
   "NFE": {
     "date": "2027-02-15",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-16",
     "last_report_quarter": "FY26Q3"
@@ -694,27 +694,27 @@
   },
   "ORCL": {
     "date": "2027-03-15",
-    "period_end": null,
+    "period_end": "2027-02-28",
     "quarter": "FY27Q3",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-12-14",
     "last_report_quarter": "FY27Q2"
   },
   "OUST": {
     "date": "2027-02-02",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-03",
     "last_report_quarter": "FY26Q3"
   },
   "POWI": {
     "date": "2027-02-03",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-04",
     "last_report_quarter": "FY26Q3"
@@ -730,18 +730,18 @@
   },
   "RIVN": {
     "date": "2027-01-28",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-10-29",
     "last_report_quarter": "FY26Q3"
   },
   "SEDG": {
     "date": "2027-02-03",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-04",
     "last_report_quarter": "FY26Q3"
@@ -759,16 +759,16 @@
     "date": "2027-01-28",
     "last_report_date": "2026-10-29",
     "last_report_quarter": "FY27Q1",
-    "period_end": null,
+    "period_end": "2027-01-01",
     "quarter": "FY27Q2",
     "source": "grokbot-rails",
-    "updated_at": "2026-12-16T15:20:16"
+    "updated_at": "2026-12-18T07:06:39"
   },
   "SNOW": {
     "date": "2027-03-03",
-    "period_end": null,
+    "period_end": "2027-01-31",
     "quarter": "FY27Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-12-02",
     "last_report_quarter": "FY27Q3"
@@ -796,25 +796,25 @@
     "date": "2027-01-26",
     "last_report_date": "2026-10-27",
     "last_report_quarter": "FY27Q1",
-    "period_end": null,
+    "period_end": "2027-01-01",
     "quarter": "FY27Q2",
     "source": "grokbot-rails",
-    "updated_at": "2026-12-16T15:20:16"
+    "updated_at": "2026-12-18T07:06:39"
   },
   "SYNA": {
     "date": "2027-02-04",
-    "period_end": null,
+    "period_end": "2026-12-26",
     "quarter": "FY27Q2",
     "source": "grokbot-rails",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "last_report_date": "2026-11-05",
     "last_report_quarter": "FY27Q1"
   },
   "TEAM": {
     "date": "2027-02-04",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY27Q2",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-05",
     "last_report_quarter": "FY27Q1"
@@ -830,9 +830,9 @@
   },
   "TGT": {
     "date": "2027-02-17",
-    "period_end": null,
+    "period_end": "2027-01-30",
     "quarter": "FY27Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-19",
     "last_report_quarter": "FY27Q3"
@@ -876,18 +876,18 @@
   },
   "TWST": {
     "date": "2027-02-11",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY27Q1",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-12",
     "last_report_quarter": "FY26Q4"
   },
   "TXG": {
     "date": "2027-02-04",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-05",
     "last_report_quarter": "FY26Q3"
@@ -912,9 +912,9 @@
   },
   "VG": {
     "date": "2027-02-09",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-10",
     "last_report_quarter": "FY26Q3"
@@ -948,9 +948,9 @@
   },
   "WULF": {
     "date": "2027-02-05",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-11-06",
     "last_report_quarter": "FY26Q3"
@@ -966,9 +966,9 @@
   },
   "VRT": {
     "date": "2027-01-27",
-    "period_end": null,
+    "period_end": "2026-12-31",
     "quarter": "FY26Q4",
-    "updated_at": "2026-12-16T15:20:16",
+    "updated_at": "2026-12-18T07:06:39",
     "source": "grokbot-rails",
     "last_report_date": "2026-10-28",
     "last_report_quarter": "FY26Q3"
